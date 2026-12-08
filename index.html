@@ -1,136 +1,97 @@
-<!DOCTYPE html>
-<html>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<style>
-html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
-</style>
-<body class="w3-light-grey">
-
-<!-- Page Container -->
-<div class="w3-content w3-margin-top" style="max-width:1400px;">
-
-  <!-- The Grid -->
-  <div class="w3-row-padding">
-  
-    <!-- Left Column -->
-    <div class="w3-third">
-    
-      <div class="w3-white w3-text-grey w3-card-4">
-        <div class="w3-display-container">
-          <img src="https://media.licdn.com/dms/image/D5603AQFQgijk2aG-Wg/profile-displayphoto-shrink_800_800/0/1705419847774?e=1716422400&v=beta&t=Iq8aeSlrjM-CgjvYV28tCcMaeQtvMB8eKqe0O4oO9HE" style="width:100%" >
-          <div class="w3-display-bottomleft w3-container w3-text-white">
-            <h2>Ruei-Han, Shih</h2>
-          </div>
-        </div>
-        <div class="w3-container">
-          <p><i class="fa fa-briefcase fa-fw w3-margin-right w3-large w3-text-teal"></i>Student</p>
-          <p><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-teal"></i>Taiwan, Tpe</p>
-          <p><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-teal"></i>Alisashi13@gmail.com</p>
-          <hr>
-
-          <p class="w3-large"><b><i class="fa fa-asterisk fa-fw w3-margin-right w3-text-teal"></i>Skills</b></p>
-          <p>C/C++</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:90%">90%</div>
-          </div>
-          <p>Python</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:80%">
-              <div class="w3-center w3-text-white">80%</div>
-            </div>
-          </div>
-          <p>HTML/CSS</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:75%">75%</div>
-          </div>
-          <p>MySQL</p>
-          <div class="w3-light-grey w3-round-xlarge w3-small">
-            <div class="w3-container w3-center w3-round-xlarge w3-teal" style="width:50%">50%</div>
-          </div>
-          <br>
-
-          <p class="w3-large w3-text-theme"><b><i class="fa fa-globe fa-fw w3-margin-right w3-text-teal"></i>Languages</b></p>
-          <p>English</p>
-          <div class="w3-light-grey w3-round-xlarge">
-            <div class="w3-round-xlarge w3-teal" style="height:24px;width:100%"></div>
-          </div>
-          <p>Mandarin</p>
-          <div class="w3-light-grey w3-round-xlarge">
-            <div class="w3-round-xlarge w3-teal" style="height:24px;width:55%"></div>
-          </div>
-          <p>Japanese</p>
-          <div class="w3-light-grey w3-round-xlarge">
-            <div class="w3-round-xlarge w3-teal" style="height:24px;width:25%"></div>
-          </div>
-          <br>
-        </div>
-      </div><br>
-
-    <!-- End Left Column -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="description" content="Ruei-Han Shih's portfolio of engineering projects and research in multi-site MRI, generative audio, and cloud systems.">
+  <title>Ruei-Han Shih · Research &amp; Engineering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead wrap">
+  <a class="brand" href="#top" aria-label="Ruei-Han Shih, home">RHS<span>.</span></a>
+  <nav aria-label="Primary"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#beyond">Beyond</a><a class="contact-link" href="#contact">Contact</a></nav>
+</header>
+<main id="main">
+  <section aria-labelledby="name" class="hero wrap">
+    <div>
+      <p class="kicker hero-kicker">COMPUTER SCIENCE · ENGINEERING · RESEARCH</p>
+      <h1 id="name">Ruei-Han <span>Shih<span class="period" aria-hidden="true">.</span></span></h1>
+      <p class="motto">Curiosity into knowledge.<br><em>Knowledge into impact.</em></p>
+      <p class="intro">I'm Ruei-Han, a computer science enthusiast interested in building meaningful systems at the intersection of technology and human needs.</p>
+      <a class="button" href="#work">Explore my work</a>
     </div>
-
-    <!-- Right Column -->
-    <div class="w3-twothird">
-    
-      <div class="w3-container w3-card w3-white w3-margin-bottom">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-suitcase fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Work Experience</h2>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Undergraduate Research Assistant / Chang Gung University</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Jan 2024 - Feb 2024</h6>
-          <p>Developed new service with Zenbo Junior robot, using face and speech recognition.</p>
-          <hr>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Web Developer / Chang Gung University</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Dec 2023 - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-          <p>Developed the website for the CGU-SUTD Dual Master Program in Nano-Electronic Engineering and Design (NEED). Provided easy access and simple navigation to the information about the program for all users using either Chinese or English.</p>
-      
-        </div>
-        
+    <figure class="print">
+      <!-- PHOTO: replace the picture and its caption together. See README.md. -->
+      <div class="mat"><img src="assets/ridges.jpg" width="1100" height="1260" alt="An ochre sun above layers of sage and forest-green ridges, etched with fine curved lines."></div>
+      <figcaption><i>Ridge lines</i><span>Generative print</span></figcaption>
+    </figure>
+  </section>
+  <div class="folio wrap"><span lang="zh-Hant">施瑞涵</span><span>Taipei, Taiwan</span></div>
+  <section id="work" class="section wrap" aria-labelledby="work-title">
+    <h2 id="work-title">Selected <em>work</em></h2>
+    <article class="feature" id="audiobook">
+      <div class="audio-print"><img src="assets/sound-lines.png" width="1100" height="640" alt="" loading="lazy"></div>
+      <div class="feature-copy">
+        <p class="kicker">Capstone project · Generative audio</p>
+        <h3>Feel the Text, Hear the Music</h3>
+        <p class="subtitle">AI Audiobook Music Generation System Based on Text Emotion Recognition</p>
+        <p>How should a passage sound when a character’s excitement gives way to fear? Our system uses emotion in a script to guide the music beneath its narration.</p>
+        <details><summary>Inside the project</summary>
+          <p>I proposed the project and led a team of three. We used valence, arousal, and tension to describe the emotional character of a passage and compared rule-based and AI-driven ways to score it.</p>
+          <p>Our Python system takes a script through a Flask API and returns a WAV file mixing speech, generated music, and sound effects. We demonstrated it publicly, ran user tests, and gathered expert feedback.</p>
+        </details>
+        <a class="text-link" href="https://github.com/AlisaShi/FeelTheTextHearTheMusic">View project on GitHub</a>
       </div>
-
-      <div class="w3-container w3-card w3-white">
-        <h2 class="w3-text-grey w3-padding-16"><i class="fa fa-certificate fa-fw w3-margin-right w3-xxlarge w3-text-teal"></i>Education</h2>
-        
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Chang Gung University</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>Sep 2022 - <span class="w3-tag w3-teal w3-round">Current</span></h6>
-          <p>Bachelor's degree in Computer
-            Science and Information
-            Engineering</p>
-          <hr>
-        </div>
-        <div class="w3-container">
-          <h5 class="w3-opacity"><b>Taipei JingMei Girls High School</b></h5>
-          <h6 class="w3-text-teal"><i class="fa fa-calendar fa-fw w3-margin-right"></i>2019 - 2022</h6>
-          <p>High School</p><br>
-        </div>
-      </div>
-
-    <!-- End Right Column -->
+    </article>
+    <div class="projects">
+      <article><p class="kicker">Neuroimaging · NHRI</p><h3>Multi-site MRI harmonization</h3>
+        <p>When two scans differ, how much of the difference comes from the scanner? We designed a comparison of ComBat and CovBat around this question.</p>
+        <details><summary>Research design</summary><p>In a two-person team, I studied how the methods handle site effects. Our comparison plan examined covariance differences, preservation of biological signals, and downstream prediction.</p><p><strong>Proposed direction.</strong> We outlined a federated alternative that would keep raw images at each institution. This work reached the design stage.</p></details>
+      </article>
+      <article><p class="kicker">Software systems · Independent</p><h3>Containerized cloud system</h3>
+        <p>I built a containerized cloud system for an independent course project, connecting Python services through a REST API.</p>
+        <details><summary>Engineering focus</summary><p>Docker provided the service environments. The project brought together two parts of systems work: packaging a service so it can run independently and defining how another service calls it.</p></details>
+      </article>
+      <article><p class="kicker">Research internship · Japan</p><h3>Nanopore experiments in Tokyo</h3>
+        <p>At the University of Tokyo’s Daiguji Laboratory, I worked with a doctoral researcher on electroosmotic flow through nanopores.</p>
+        <details><summary>Experimental work</summary><p>After studying the thermal engineering literature, I conducted flow experiments and took electrical conductance measurements used to estimate nanopore size.</p></details>
+      </article>
     </div>
-    
-  <!-- End Grid -->
+  </section>
+  <section class="tint" id="experience" aria-labelledby="experience-title"><div class="section split wrap">
+    <div><h2 id="experience-title">Research &amp;<br><em>experience</em></h2>
+      <aside class="education"><p class="kicker">Education</p><h3>Chang Gung University</h3><p>B.S. in Computer Science and Information Engineering</p><p class="meta">2022–2026 · Taoyuan, Taiwan</p></aside>
+    </div>
+    <div class="timeline">
+      <article><p class="meta">Jul 2026 – Present · NHRI</p><h3>Research Assistant</h3><p>At the National Health Research Institutes, I bring literature and expert input together for a proposed national brain imaging consortium. I also design a traveling-subject study in which the same people would be scanned at multiple sites, and contribute to IRB planning.</p></article>
+      <article><p class="meta">Mar – Jun 2026 · NHRI</p><h3>Undergraduate Researcher</h3><p>Planned quality control, preprocessing, and evaluation for a comparison of multi-site brain MRI harmonization methods.</p></article>
+      <article><p class="meta">Jun – Aug 2025 · The University of Tokyo</p><h3>Summer Research Intern</h3><p>Joined the Department of Mechanical Engineering through CGU’s overseas internship program to study fluid transport at the nanoscale.</p></article>
+      <article><p class="meta">Sep 2024 – Feb 2025 · Chang Gung University</p><h3>Web Development Assistant</h3><p>Built and maintained conference pages for the Polymer and Biomedical Materials Laboratory, tracking changes in Git and deploying updates via FTP.</p></article>
+      <article><p class="meta">Dec 2023 – Feb 2024 · Chang Gung University</p><h3>Website Assistant</h3><p>Rebuilt multilingual page mappings for the Nanotechnology Program and improved keyboard navigation, alternative text, and color contrast.</p></article>
+    </div>
+  </div></section>
+  <section class="section split wrap" id="awards" aria-labelledby="awards-title">
+    <h2 id="awards-title">Awards &amp;<br><em>funding</em></h2>
+    <div class="awards">
+      <article><p class="meta">2025–2026 · National Science and Technology Council</p><h3>NSTC Undergraduate Research Grant</h3><p>Individual research funding for the emotion-guided audiobook project.</p></article>
+      <article><p class="meta">Dec 2025 · Chang Gung University</p><h3>Third Place (Merit Award)</h3><p>Undergraduate Capstone Exhibition, awarded to our <a href="#audiobook">audiobook team</a>.</p></article>
+      <article><p class="meta">2025 · Taiwan Ministry of Education</p><h3>Xuehai Feiyang Scholarship</h3><p>Supported my summer research internship at the University of Tokyo.</p></article>
+    </div>
+  </section>
+  <section id="beyond" class="beyond wrap" aria-labelledby="beyond-title">
+    <div><h2 id="beyond-title">Beyond <em>Engineering</em></h2><p>Away from the lab and keyboard, two sports I enjoy are badminton and golf.</p></div>
+    <div class="sports"><span class="court" aria-hidden="true"></span><span>Badminton</span><span class="green" aria-hidden="true"></span><span>Golf</span></div>
+  </section>
+</main>
+<footer id="contact"><div class="wrap">
+  <div class="footer-main"><div><p class="kicker">Contact</p><h2>Find me on <em>GitHub.</em></h2></div>
+    <a class="button light" href="https://github.com/AlisaShi">GitHub · @AlisaShi</a>
+    <!-- CV: insert the link here after adding the final PDF. See README.md. -->
   </div>
-  
-  <!-- End Page Container -->
-</div>
-
-<footer class="w3-container w3-teal w3-center w3-margin-top">
-  <p>Find me on social media.</p>
-  <i class="fa fa-facebook-official w3-hover-opacity"></i>
-  <i class="fa fa-instagram w3-hover-opacity"></i>
-  <i class="fa fa-snapchat w3-hover-opacity"></i>
-  <i class="fa fa-pinterest-p w3-hover-opacity"></i>
-  <i class="fa fa-twitter w3-hover-opacity"></i>
-  <i class="fa fa-linkedin w3-hover-opacity"></i>
-  <p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank">w3.css</a></p>
-</footer>
-
+  <div class="footer-end"><span>© Ruei-Han Shih</span><a href="#top">Back to top</a></div>
+</div></footer>
 </body>
 </html>
