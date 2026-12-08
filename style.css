@@ -10,7 +10,7 @@
   --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
 }
 * { box-sizing: border-box; }
-html { scroll-padding-top: 1rem; }
+html { scroll-padding-top: 5.5rem; }
 body { margin: 0; background: var(--paper); color: var(--forest); font: 1rem/1.6 var(--sans); }
 .wrap { width: min(86%, 1240px); margin-inline: auto; }
 h1,h2,h3,p,figure { margin: 0; }
@@ -21,12 +21,38 @@ a:focus-visible,summary:focus-visible { outline: 3px solid #a15b26; outline-offs
 .skip { position: fixed; z-index: 2; top: .6rem; left: 1rem; padding: .6em 1em; background: white; transform: translateY(-180%); }
 .skip:focus { transform: none; }
 .masthead,.folio,.footer-end,nav,.footer-main,figcaption { display: flex; align-items: center; justify-content: space-between; }
-.masthead { padding-block: .8rem; border-bottom: 1px solid var(--line); }
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+  padding: .8rem max(7%, calc((100% - 1240px) / 2));
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+@supports (backdrop-filter: blur(12px)) {
+  .masthead {
+    background: rgb(248 246 239 / 94%);
+    backdrop-filter: blur(12px);
+  }
+}
 .brand { font-size: 2.25rem; line-height: 1.2; letter-spacing: -.09em; text-decoration: none; }
 .brand span,.period { color: var(--sage); }
 nav { gap: clamp(1rem,2.6vw,2.75rem); }
 nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9rem; text-decoration: none; }
-nav a:hover,.footer-end a:hover { text-decoration: underline; }
+nav a { position: relative; }
+.footer-end a:hover { text-decoration: underline; }
+.masthead nav a:not(.contact-link)::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 .35rem;
+  height: 1px;
+  background: var(--sage);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.masthead nav a:is(:hover, :focus-visible)::after { transform: scaleX(1); }
+.masthead .contact-link:is(:hover, :focus-visible) { background: var(--forest); color: var(--paper); }
 .contact-link { border: 1px solid #879687; min-height: 2.4rem; padding-inline: 1.05rem; border-radius: 99px; }
 .hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(2rem,6vw,7rem); align-items: center; padding-block: clamp(2.6rem,4.5vw,5rem); }
 .kicker,.meta,.folio,figcaption span { font-family: var(--mono); color: var(--muted); }
@@ -86,6 +112,7 @@ footer h2 { margin-top: .7rem; }
 .footer-end { margin-top: 3rem; border-top: 1px solid #65796a; padding-top: .85rem; font-size: .85rem; }
 @media (max-width: 850px) {
   .wrap { width: 90%; }
+  .masthead.wrap { width: 100%; padding-inline: 5%; }
   .hero { gap: 2rem; }
   .projects { gap: 1.3rem; }
 }
@@ -112,9 +139,46 @@ footer h2 { margin-top: .7rem; }
   .hero-kicker { font-size: .75rem; letter-spacing: .01em; gap: .45rem; }
 }
 @media (max-width: 355px) {
+  html { scroll-padding-top: 7.75rem; }
   .masthead { align-items: flex-start; flex-direction: column; gap: .25rem; }
   nav { width: 100%; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
+  .hero h1, .hero .motto, .hero .intro {
+    animation: type-arrival .6s cubic-bezier(.2,.7,.25,1) backwards;
+  }
+  .hero .motto { animation-delay: .09s; }
+  .hero .intro { animation-delay: .16s; }
+  .print .mat img { animation: uncover-print .85s cubic-bezier(.22,.7,.25,1) backwards; }
+  .masthead nav a::after { transition: transform .23s ease-out; }
+  .contact-link { transition: color .18s, background-color .18s; }
+
+  /* A fine green rule tracks reading position in supporting browsers. */
+  @supports (animation-timeline: scroll()) {
+    .masthead::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 -1px;
+      height: 2px;
+      background: var(--sage);
+      pointer-events: none;
+      transform-origin: left;
+      animation: reading-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+@keyframes type-arrival {
+  from { opacity: 0; transform: translateY(.14em); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes uncover-print {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0); }
+}
+@keyframes reading-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
 }
